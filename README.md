@@ -46,31 +46,11 @@ cd Money\ Manage
 
 > **Note**: Test mode Firestore rules allow public read/write access. This is fine for personal use, but consider adding security rules for production use.
 
-### Step 4: Create Your Config File
+### Step 4: Firebase Config
 
-1. Copy the template file:
+The `firebase-config.js` file is already included in this private repository with the Firebase credentials configured.
 
-   ```bash
-   cp firebase-config.template.js firebase-config.js
-   ```
-
-2. Open `firebase-config.js` in your text editor
-
-3. Replace the placeholder values with your actual Firebase config:
-
-   ```javascript
-   export const firebaseConfig = {
-     apiKey: "YOUR_ACTUAL_API_KEY",
-     authDomain: "your-project-id.firebaseapp.com",
-     projectId: "your-project-id",
-     storageBucket: "your-project-id.firebasestorage.app",
-     messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-     appId: "YOUR_APP_ID",
-     measurementId: "YOUR_MEASUREMENT_ID",
-   };
-   ```
-
-4. Save the file
+> **Note**: Since this is a private repository, the Firebase config is included directly. Do not make this repository public without removing the config file first.
 
 ### Step 5: Run the App
 
@@ -131,11 +111,11 @@ npx http-server
 
 ## 🔒 Security Notes
 
-### API Key Safety
+### Private Repository
 
-- `firebase-config.js` is gitignored and won't be committed
-- Never commit real API keys to GitHub
-- The template file (`firebase-config.template.js`) is safe to commit
+- This repository is **private** and contains Firebase credentials
+- **Do not make this repository public** without removing `firebase-config.js` first
+- Only share access with trusted collaborators
 
 ### Firebase Security Rules
 
@@ -162,8 +142,7 @@ Money Manage/
 ├── index.html                      # Main HTML file
 ├── style.css                       # Stylesheet
 ├── app.js                         # Main JavaScript (Firestore integrated)
-├── firebase-config.js             # Your Firebase config (gitignored)
-├── firebase-config.template.js    # Template for GitHub
+├── firebase-config.js             # Firebase configuration
 ├── .gitignore                     # Git ignore file
 └── README.md                      # This file
 ```
